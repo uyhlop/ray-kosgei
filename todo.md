@@ -4,3 +4,12 @@
 - [ ] Add smooth micro-animations, hover transitions, and smooth scroll behavior.
 - [ ] Rebuild and validate the redesigned page locally.
 - [ ] Deploy the redesign publicly and ensure GitHub stays in sync.
+- [ ] Change the ThinkRN card subtitle to "Under Development" and add a subtle "Shelved" indicator.
+- [ ] Make the Sentinel Dashboard private from the public links page by removing public click access and labeling it "Private — Invite Only".
+- [ ] Keep ThinkRN Exams and GitHub publicly accessible.
+- [ ] Rebuild, redeploy to the same public URL, and sync GitHub.
+- [ ] Replace the Sentinel Dashboard public card destination with a dedicated Sentinel overview landing page.
+- [ ] Build a professional Apple-inspired Sentinel pitch page covering barber shops, coaching businesses, trucking/logistics, and maritime/acquisition plays without exposing the actual dashboard.
+- [ ] Add a clear Contact Ray or Interested CTA at the bottom of the Sentinel overview page.
+- [ ] Keep ThinkRN labeled Under Development with a Shelved indicator.
+- [ ] Rebuild, redeploy to the same public URL, and sync GitHub with the new Sentinel landing page.
