@@ -1,0 +1,6 @@
+- [ ] Rework the page into an Apple-inspired premium dark-mode layout with generous whitespace and confident typography.
+- [ ] Replace the current block-based layout with airy sections, glassmorphism cards, subtle gradients, and refined gold accents.
+- [ ] Preserve all approved content, including links, mission, ethical data message, testimony/resources, dream line, and the "I'm only 21" statement.
+- [ ] Add smooth micro-animations, hover transitions, and smooth scroll behavior.
+- [ ] Rebuild and validate the redesigned page locally.
+- [ ] Deploy the redesign publicly and ensure GitHub stays in sync.
