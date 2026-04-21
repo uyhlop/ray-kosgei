@@ -289,9 +289,12 @@ export default function Home() {
         </section>
 
         {/* Closing Statement */}
-        <section className="py-12 text-center">
+        <section className="py-12 text-center space-y-6">
           <p className="text-lg text-amber-200/80 leading-relaxed max-w-2xl mx-auto">
             It's a very big dream, but you can see it actively happening with my passion for learning and self-reflection.
+          </p>
+          <p className="text-base text-slate-200 leading-relaxed max-w-2xl mx-auto">
+            I'm only 21. This is the worst things will ever be — I'll only continue to get better from here.
           </p>
         </section>
 
