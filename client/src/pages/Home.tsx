@@ -14,6 +14,7 @@ type LinkItem = {
  * Ray Kosgei Links Page — Apple-Inspired Premium Dark Mode
  * Design direction for this file: generous whitespace, thin confident typography,
  * subtle glass surfaces, refined gold accents, and restrained interaction states.
+ * Copy tone: professional, grounded, minimal personal detail. Show Ray is real and focused.
  */
 export default function Home() {
   const links: {
@@ -135,7 +136,13 @@ export default function Home() {
                 {item.label}
               </span>
               {item.badge ? (
-                <span className="rounded-full bg-amber-500/10 px-2 py-0.5 text-[10px] uppercase tracking-[0.18em] text-amber-200 ring-1 ring-amber-500/20">
+                <span
+                  className={`rounded-full px-2 py-0.5 text-[10px] uppercase tracking-[0.18em] ${
+                    item.privateOnly
+                      ? "bg-white/8 text-amber-200 ring-1 ring-white/10"
+                      : "bg-amber-500/10 text-amber-200 ring-1 ring-amber-500/20"
+                  }`}
+                >
                   {item.badge}
                 </span>
               ) : null}
@@ -229,6 +236,12 @@ export default function Home() {
           <div className="rounded-2xl border border-white/10 bg-white/5 p-8 backdrop-blur-sm">
             <p className="text-base font-light leading-relaxed text-slate-200">
               I&apos;m collecting data ethically and seeking partnerships with schools and investors who share a commitment to ethical approaches. If you&apos;re interested in building something meaningful, let&apos;s connect.
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-white/8 bg-white/[0.03] p-8 backdrop-blur-sm">
+            <p className="text-sm font-light leading-relaxed text-slate-300">
+              Actively communicating with a focused group while staying committed to school.
             </p>
           </div>
         </section>

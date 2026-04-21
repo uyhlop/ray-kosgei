@@ -13,3 +13,6 @@
 - [ ] Add a clear Contact Ray or Interested CTA at the bottom of the Sentinel overview page.
 - [ ] Keep ThinkRN labeled Under Development with a Shelved indicator.
 - [ ] Rebuild, redeploy to the same public URL, and sync GitHub with the new Sentinel landing page.
+- [ ] Add grounded messaging that Ray is actively communicating with a small circle of professionals and family while focusing on school.
+- [ ] Place the new message naturally in the mission area or near the bottom without making it feel dramatic.
+- [ ] Rebuild, redeploy publicly, and keep GitHub in sync after the copy update.
