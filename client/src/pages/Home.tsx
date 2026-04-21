@@ -235,13 +235,13 @@ export default function Home() {
 
           <div className="rounded-2xl border border-white/10 bg-white/5 p-8 backdrop-blur-sm">
             <p className="text-base font-light leading-relaxed text-slate-200">
-              I&apos;m collecting data ethically and seeking partnerships with schools and investors who share a commitment to ethical approaches. If you&apos;re interested in building something meaningful, let&apos;s connect.
+              I&apos;m collecting data ethically and seeking partnerships with operators and investors who share a commitment to ethical approaches. If you&apos;re interested in building something meaningful, let&apos;s connect.
             </p>
           </div>
 
           <div className="rounded-2xl border border-white/8 bg-white/[0.03] p-8 backdrop-blur-sm">
             <p className="text-sm font-light leading-relaxed text-slate-300">
-              Actively communicating with a focused group while staying committed to school.
+              Ray is building with more focus by staying grounded and supported by a trusted circle of professionals and family. That sense of community matters here, and others who value thoughtful, steady progress are welcome to be part of it.
             </p>
           </div>
         </section>

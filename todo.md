@@ -16,3 +16,21 @@
 - [ ] Add grounded messaging that Ray is actively communicating with a small circle of professionals and family while focusing on school.
 - [ ] Place the new message naturally in the mission area or near the bottom without making it feel dramatic.
 - [ ] Rebuild, redeploy publicly, and keep GitHub in sync after the copy update.
+- [ ] Add a brief, brand-forward message about staying grounded with support from professionals and family, while inviting others to be part of that community.
+- [ ] Keep the new message to 2–3 sentences, professional, encouraging, and aligned with the Apple-inspired tone.
+- [ ] Rebuild, redeploy to the same public URL, and report the refreshed live site to the user.
+- [ ] Add a Palantir-style animated map showcase to the Sentinel overview page using canvas or SVG, with pulsing nodes and connection lines.
+- [ ] Keep the Sentinel animation clearly positioned as a visual capability demo, not the real dashboard or internal system logic.
+- [ ] Express Ray's vibe-coding journey and technical build skill in concise, brand-forward copy around the visualization.
+- [ ] Preserve the Apple-inspired dark theme with amber accents while making the animation feel technical and impressive.
+- [ ] Reframe all Sentinel copy to describe it as a practical YES/NO logic gate system with agent coordination and token optimization — not godlike or superintelligent.
+- [ ] Add a brief one-liner connecting Ray's track/relay racing background to the baton handoff concept in AI agent coordination.
+- [ ] Weave in 1-2 sentences showing how Sentinel connects Ray's diverse background (track, nursing, family, community, tech) without oversharing.
+- [ ] Emphasize authenticity and community grounding while maintaining professional tone.
+- [ ] CRITICAL: Remove ALL school/institution affiliations from the site. Ray Kosgei is the only identifier.
+- [ ] Exception: Ray can be referenced as class rep for his nursing cohort only.
+- [ ] Scan entire site (Home.tsx, Sentinel.tsx, all copy) and remove any school names, employer names, or institutional branding.
+- [ ] Rebuild, redeploy to the same public URL, and report the updated Sentinel overview to the user.
+- [ ] Sync the latest deployed site code to GitHub repository uyhlop/ray-kosgei on the main branch.
+- [ ] Ensure Palantir animation, reframed Sentinel copy, and institutional affiliation removal are included in the commit.
+- [ ] Push the updated code to origin/main and confirm completion to the user.
